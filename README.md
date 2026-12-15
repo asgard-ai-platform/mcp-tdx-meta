@@ -81,9 +81,8 @@ Add to your `claude_desktop_config.json`:
 {
   "mcpServers": {
     "tdx-meta": {
-      "command": "python",
-      "args": ["mcp_server.py"],
-      "cwd": "/path/to/mcp-tdx-meta",
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/asgard-ai-platform/mcp-tdx-meta.git", "mcp-tdx-meta"],
       "env": {
         "TDX_CLIENT_ID": "your_client_id",
         "TDX_CLIENT_SECRET": "your_client_secret"
