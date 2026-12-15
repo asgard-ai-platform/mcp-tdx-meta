@@ -26,7 +26,7 @@ TDX 綜合服務 — 圖資與索引、地理編碼、共通資料（業者、�
 ### 安裝
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-tdx-meta.git
+pip install mcp-tdx-meta
 ```
 
 或 clone 後在本機安裝：
@@ -74,7 +74,7 @@ claude mcp add --transport stdio tdx-meta -e TDX_CLIENT_ID=your_client_id -e TDX
   "mcpServers": {
     "tdx-meta": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/asgard-ai-platform/mcp-tdx-meta.git", "mcp-tdx-meta"],
+      "args": ["mcp-tdx-meta"],
       "env": {
         "TDX_CLIENT_ID": "your_client_id",
         "TDX_CLIENT_SECRET": "your_client_secret"
